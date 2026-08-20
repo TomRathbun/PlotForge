@@ -1,0 +1,35 @@
+# deps / build
+node_modules/
+dist/
+.output/
+.nitro/
+.tanstack/
+.vercel/
+*.tsbuildinfo
+
+# env / local
+.env
+.env.*
+!.env.example
+*.local
+
+# generated data
+data/*.jsonl
+data/*-qa.json
+data/*-radars.json
+!data/.gitkeep
+
+# logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# sandbox / preview (not product)
+AGENTS.md
+AGENTS.project.md
+.grok/
+artifacts/imagine_images/
+screenshots/
+.node_modules.lock
+startup.sh
+
